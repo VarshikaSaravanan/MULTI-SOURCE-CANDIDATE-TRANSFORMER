@@ -1,0 +1,66 @@
+my name is VARSHIKA S
+Coimbatore, Tamil Nadu
++91 7708035001
+varshika05saravanan@gmail.com
+LinkedIn: https://www.linkedin.com/in/varshika-saravanan2005/ 
+GitHub: https://github.com/VarshikaSaravanan
+LeetCode: https://leetcode.com/u/Varshika_Saravanan/
+
+
+EDUCATION
+Sri Ramakrishna Engineering College, Coimbatore 
+B.Tech – Information Technology | 2023 – 2027 
+CGPA: 9.12 / 10.0
+
+TECHNICAL SKILLS
+Programming Languages: Java, Python
+AI / Machine Learning: Random Forest Regressor, Generative AI, LangChain, FAISS, Retrieval-Augmented Generation (RAG), Ollama, Gemini API, OpenCV, NumPy
+Web Development: Flask, React.js, REST APIs
+Databases: MongoDB, MySQL
+Cloud & Tools: AWS, Git, GitHub, Gitlab, Google Colab, Snowflake
+Network Security & Analysis: Wireshark, Burp Suite, Nmap, Kali Linux, Autopsy, OSI Model
+
+
+INTERNSHIP EXPERIENCE
+Cyber Security Intern at Hackup Technology | Jun 2025 – Jul 2025
+Analyzed network vulnerabilities and security risks using industry-standard tools and performed security assessments involving SQL Injection, Cross-Site Scripting (XSS), Packet Analyzing using wireshark and network scanning techniques.
+Worked in Linux-based environments and gained practical exposure to cybersecurity workflows and troubleshooting methodologies.
+Collaborated on identifying and documenting security issues and mitigation strategies.
+
+
+PROJECTS
+AI Learning Companion – Local RAG Educational Assistant Tech Stack: Python, Flask, LangChain, FAISS, Ollama
+Developed a fully local Retrieval-Augmented Generation (RAG) educational assistant capable of answering questions from uploaded study materials.
+Implemented document ingestion, chunking, embedding generation, semantic search and context-aware question answering.
+
+Built intelligent features including flashcard generation, quiz creation, concept extraction and personalized study planning and designed a scalable retrieval pipeline using vector databases and embedding-based
+search.
+GitHub: https://github.com/VarshikaSaravanan/AI-Learning-Companion
+AI Interview Practice Partner
+Tech Stack: Python, Flask, React.js, LangChain, FAISS
+Developing an AI-powered interview preparation platform capable of conducting role-specific mock interviews.
+Implementing dynamic follow-up questioning and contextual conversation memory to simulate real interview experiences.
+Building resume analysis and ATS scoring modules to provide personalized improvement recommendations. Integrating Retrieval-Augmented Generation (RAG) for intelligent feedback generation and interview evaluation.
+GitHub: https://github.com/VarshikaSaravanan/AI-Interview-Pressure-Simulator
+Water Footprint Calculator
+Tech Stack: Python, Flask, Machine Learning
+Developed a machine learning-powered web application for estimating agricultural water consumption.
+Implemented prediction pipelines involving preprocessing, model inference and result visualization.
+Built historical tracking and reporting functionalities for data-driven decision-making. 
+GitHub: https://github.com/VarshikaSaravanan/Water-Footprint-Calculator
+SDV Lane Keeping Assistant
+Tech Stack: Python, OpenCV, Computer Vision
+Developed an ADAS-inspired lane keeping assistance system for Software Defined Vehicles using Python and OpenCV.
+Built a real-time lane detection pipeline incorporating image preprocessing, Canny edge detection, perspective transformation, Hough Line Transform, and lane tracking algorithms.
+Implemented modular and reusable software components for lane extraction, vehicle positioning, and trajectory estimation and optimized processing workflows to improve detection accuracy and computational efficiency across diverse road and lighting conditions.
+Conducted testing and validation on multiple driving scenarios, enhancing robustness and reliability of lane recognition.
+Leveraged automation techniques and algorithm optimization principles commonly used in automotive software development and intelligent mobility systems.
+GitHub: https://github.com/VarshikaSaravanan/Lane-Keeping-for-SDV
+ACHIEVEMENTS
+NPTEL Artificial Intelligence – Top 1% (Score: 92%)
+Published Research Paper in International Journal
+AWS Cloud Foundations Certified
+SnowPro Associate Platform Certified
+NIELIT Robotic Process Automation Bootcamp
+MATLAB Onramp Certified
+Simulink Onramp Certified

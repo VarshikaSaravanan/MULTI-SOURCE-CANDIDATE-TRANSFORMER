@@ -1,0 +1,55 @@
+{
+  "Name": "Varshika",
+  "primary_email": "varshika05saravanan@gmail.com",
+  "phone": "+17708035001",
+  "skills": [
+    "Java",
+    "Aws",
+    "React",
+    "Python",
+    "Sql"
+  ],
+  "confidence": 0.89,
+  "provenance": [
+    {
+      "field": "full_name",
+      "source": "Recruiter CSV",
+      "method": "conflict_resolution_priority"
+    },
+    {
+      "field": "location",
+      "source": "Recruiter CSV",
+      "method": "conflict_resolution_priority"
+    },
+    {
+      "field": "headline",
+      "source": "Recruiter CSV",
+      "method": "conflict_resolution_priority"
+    },
+    {
+      "field": "emails",
+      "source": "Multiple",
+      "method": "set_union_merge"
+    },
+    {
+      "field": "phones",
+      "source": "Multiple",
+      "method": "set_union_merge"
+    },
+    {
+      "field": "skills",
+      "source": "Multiple",
+      "method": "set_union_merge"
+    },
+    {
+      "field": "links",
+      "source": "Multiple",
+      "method": "set_union_merge"
+    },
+    {
+      "field": "experience",
+      "source": "Multiple",
+      "method": "set_union_merge"
+    }
+  ]
+}
